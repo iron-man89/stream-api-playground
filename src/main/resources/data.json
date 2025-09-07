@@ -1,0 +1,308 @@
+{
+  "departments": [
+    {
+      "id": 1,
+      "name": "Engineering",
+      "location": "Bengaluru"
+    },
+    {
+      "id": 2,
+      "name": "Sales",
+      "location": "Mumbai"
+    },
+    {
+      "id": 3,
+      "name": "HR",
+      "location": "Kolkata"
+    },
+    {
+      "id": 4,
+      "name": "Finance",
+      "location": "Pune"
+    }
+  ],
+  "persons": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "age": 28,
+      "gender": "F",
+      "departmentId": 1
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "age": 35,
+      "gender": "M",
+      "departmentId": 1
+    },
+    {
+      "id": 3,
+      "name": "Charlie",
+      "age": 41,
+      "gender": "M",
+      "departmentId": 2
+    },
+    {
+      "id": 4,
+      "name": "Diana",
+      "age": 23,
+      "gender": "F",
+      "departmentId": 2
+    },
+    {
+      "id": 5,
+      "name": "Esha",
+      "age": 30,
+      "gender": "F",
+      "departmentId": 3
+    },
+    {
+      "id": 6,
+      "name": "Farhan",
+      "age": 29,
+      "gender": "M",
+      "departmentId": 3
+    },
+    {
+      "id": 7,
+      "name": "Gopal",
+      "age": 50,
+      "gender": "M",
+      "departmentId": 4
+    },
+    {
+      "id": 8,
+      "name": "Hina",
+      "age": 45,
+      "gender": "F",
+      "departmentId": 4
+    },
+    {
+      "id": 9,
+      "name": "Ian",
+      "age": 32,
+      "gender": "M",
+      "departmentId": 1
+    },
+    {
+      "id": 10,
+      "name": "Jaya",
+      "age": 27,
+      "gender": "F",
+      "departmentId": 2
+    },
+    {
+      "id": 11,
+      "name": "Kunal",
+      "age": 34,
+      "gender": "M",
+      "departmentId": 1
+    },
+    {
+      "id": 12,
+      "name": "Leela",
+      "age": 38,
+      "gender": "F",
+      "departmentId": 3
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "name": "Laptop",
+      "category": "Electronics",
+      "price": 80000.0
+    },
+    {
+      "id": 102,
+      "name": "Phone",
+      "category": "Electronics",
+      "price": 60000.0
+    },
+    {
+      "id": 103,
+      "name": "Headphones",
+      "category": "Electronics",
+      "price": 5000.0
+    },
+    {
+      "id": 104,
+      "name": "T-shirt",
+      "category": "Clothing",
+      "price": 999.0
+    },
+    {
+      "id": 105,
+      "name": "Jeans",
+      "category": "Clothing",
+      "price": 1999.0
+    },
+    {
+      "id": 106,
+      "name": "Blender",
+      "category": "Home",
+      "price": 3500.0
+    },
+    {
+      "id": 107,
+      "name": "Novel",
+      "category": "Books",
+      "price": 499.0
+    },
+    {
+      "id": 108,
+      "name": "Notebook",
+      "category": "Books",
+      "price": 199.0
+    },
+    {
+      "id": 109,
+      "name": "Rice",
+      "category": "Grocery",
+      "price": 1200.0
+    },
+    {
+      "id": 110,
+      "name": "Oil",
+      "category": "Grocery",
+      "price": 1800.0
+    },
+    {
+      "id": 111,
+      "name": "Mixer",
+      "category": "Home",
+      "price": 4500.0
+    },
+    {
+      "id": 112,
+      "name": "Sneakers",
+      "category": "Clothing",
+      "price": 2999.0
+    }
+  ],
+  "orders": [
+    {
+      "id": 201,
+      "personId": 1,
+      "productIds": [
+        101,
+        103
+      ],
+      "orderDate": "2024-06-10",
+      "totalAmount": 85000.0
+    },
+    {
+      "id": 202,
+      "personId": 2,
+      "productIds": [
+        109,
+        110,
+        108
+      ],
+      "orderDate": "2024-07-01",
+      "totalAmount": 3199.0
+    },
+    {
+      "id": 203,
+      "personId": 3,
+      "productIds": [
+        102,
+        111
+      ],
+      "orderDate": "2024-07-15",
+      "totalAmount": 64500.0
+    },
+    {
+      "id": 204,
+      "personId": 4,
+      "productIds": [
+        104,
+        105,
+        112
+      ],
+      "orderDate": "2024-07-20",
+      "totalAmount": 5997.0
+    },
+    {
+      "id": 205,
+      "personId": 5,
+      "productIds": [
+        107,
+        108
+      ],
+      "orderDate": "2024-08-02",
+      "totalAmount": 698.0
+    },
+    {
+      "id": 206,
+      "personId": 6,
+      "productIds": [
+        106,
+        111
+      ],
+      "orderDate": "2024-08-15",
+      "totalAmount": 8000.0
+    },
+    {
+      "id": 207,
+      "personId": 7,
+      "productIds": [
+        101,
+        102,
+        103
+      ],
+      "orderDate": "2024-08-28",
+      "totalAmount": 145000.0
+    },
+    {
+      "id": 208,
+      "personId": 8,
+      "productIds": [
+        109
+      ],
+      "orderDate": "2024-09-05",
+      "totalAmount": 1200.0
+    },
+    {
+      "id": 209,
+      "personId": 9,
+      "productIds": [
+        111,
+        106,
+        103
+      ],
+      "orderDate": "2024-09-10",
+      "totalAmount": 13000.0
+    },
+    {
+      "id": 210,
+      "personId": 10,
+      "productIds": [
+        104,
+        112
+      ],
+      "orderDate": "2024-09-18",
+      "totalAmount": 3998.0
+    },
+    {
+      "id": 211,
+      "personId": 11,
+      "productIds": [
+        102
+      ],
+      "orderDate": "2024-10-01",
+      "totalAmount": 60000.0
+    },
+    {
+      "id": 212,
+      "personId": 12,
+      "productIds": [
+        107,
+        110
+      ],
+      "orderDate": "2024-10-08",
+      "totalAmount": 2299.0
+    }
+  ]
+}
